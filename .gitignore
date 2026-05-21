@@ -1,0 +1,4 @@
+node_modules/
+.last-thread-id
+.DS_Store
+*.log

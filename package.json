@@ -1,0 +1,24 @@
+{
+  "name": "codex-sdk-test",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "hello": "tsx hello.ts",
+    "session": "tsx session-resume.ts",
+    "session:resume": "tsx session-resume.ts --resume",
+    "think": "tsx think-hard.ts",
+    "interactive": "tsx interactive.ts",
+    "fork": "tsx fork-explore.ts",
+    "tool": "tsx with-tool.ts"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "@openai/codex-sdk": "latest",
+    "zod": "^4.0.0"
+  },
+  "devDependencies": {
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0"
+  }
+}
