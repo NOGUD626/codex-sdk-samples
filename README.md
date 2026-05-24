@@ -1,5 +1,13 @@
 # codex-sdk-test
 
+![TypeScript](https://img.shields.io/badge/TypeScript-5.x-3178C6?logo=typescript&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-18+-5FA04E?logo=nodedotjs&logoColor=white)
+![Codex SDK](https://img.shields.io/badge/OpenAI_Codex_SDK-0.132.0-412991?logo=openai&logoColor=white)
+![Codex CLI](https://img.shields.io/badge/codex_CLI-0.131.0-412991?logo=openai&logoColor=white)
+![MCP](https://img.shields.io/badge/MCP_SDK-1.x-8A2BE2)
+![macOS](https://img.shields.io/badge/macOS-Apple_Silicon-000000?logo=apple&logoColor=white)
+![License](https://img.shields.io/badge/License-Public_Domain-lightgrey)
+
 [OpenAI Codex SDK](https://www.npmjs.com/package/@openai/codex-sdk) (TypeScript) の最小動作確認用サンプル。
 
 同等のサンプルを Claude Agent SDK 版でも用意しています:
